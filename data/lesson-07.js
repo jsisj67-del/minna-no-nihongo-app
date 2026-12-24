@@ -110,111 +110,128 @@ window.MinnaData.lesson07 = {
     }
   ],
 
-  exercises: [
-    {
-      id: "l7-e01",
-      prompt: "Tôi cắt giấy bằng kéo.",
-      answers: ["はさみで紙を切ります", "はさみで紙を切ります。"],
-      grammar: "Danh từ (công cụ) + で + Động từ",
-      explanation: "はさみ là cái kéo, 紙 là giấy, 切ります là cắt. Trợ từ で chỉ công cụ dùng để cắt."
-    },
-    {
-      id: "l7-e02",
-      prompt: "Tôi ăn cơm bằng đũa.",
-      answers: ["箸でごはんを食べます", "箸でごはんを食べます。", "はしでごはんを食べます", "はしでごはんを食べます。"],
-      grammar: "Danh từ (công cụ) + で + Động từ",
-      explanation: "箸（はし）là đũa. で đứng sau danh từ chỉ công cụ, còn を đánh dấu đối tượng của hành động ăn."
-    },
-    {
-      id: "l7-e03",
-      prompt: "Tôi viết báo cáo bằng máy tính.",
-      answers: ["パソコンでレポートを書きます", "パソコンでレポートを書きます。"],
-      grammar: "Danh từ (công cụ) + で + Động từ",
-      explanation: "パソコン là máy tính cá nhân, レポート là báo cáo, 書きます là viết."
-    },
-    {
-      id: "l7-e04",
-      prompt: "Từ 'Cảm ơn' trong tiếng Nhật là gì?",
-      answers: ["「ありがとう」は日本語で何ですか", "「ありがとう」は日本語で何ですか。", "ありがとうは日本語で何ですか", "ありがとうは日本語で何ですか。"],
-      grammar: "「Từ / câu」+ は + ～語で + 何ですか",
-      explanation: "日本語 là tiếng Nhật. で chỉ ngôn ngữ dùng để diễn đạt từ hoặc câu được hỏi."
-    },
-    {
-      id: "l7-e05",
-      prompt: "Tôi tặng hoa cho bạn.",
-      answers: ["友達に花をあげます", "友達に花をあげます。", "ともだちにはなをあげます", "ともだちにはなをあげます。"],
-      grammar: "N1 は N2 に N3 を あげます",
-      explanation: "あげます là cho/tặng. 友達に chỉ người nhận, 花を là vật được tặng."
-    },
-    {
-      id: "l7-e06",
-      prompt: "Anh Yamada tặng hoa cho anh Santos.",
-      answers: ["山田さんはサントスさんに花をあげます", "山田さんはサントスさんに花をあげます。"],
-      grammar: "N1 は N2 に N3 を あげます",
-      explanation: "山田さん là người tặng, サントスさん là người nhận, 花 là vật được tặng."
-    },
-    {
-      id: "l7-e07",
-      prompt: "Tôi cho bạn mượn tiền.",
-      answers: ["友達にお金を貸します", "友達にお金を貸します。", "ともだちにおかねをかします", "ともだちにおかねをかします。"],
-      grammar: "Động từ かします",
-      explanation: "貸します（かします）là cho mượn. Người cho mượn đứng trước trợ từ に."
-    },
-    {
-      id: "l7-e08",
-      prompt: "Tôi dạy tiếng Nhật cho bạn.",
-      answers: ["友達に日本語を教えます", "友達に日本語を教えます。", "ともだちににほんごをおしえます", "ともだちににほんごをおしえます。"],
-      grammar: "Động từ おしえます",
-      explanation: "教えます（おしえます）là dạy hoặc chỉ cho. 友達に là người được dạy."
-    },
-    {
-      id: "l7-e09",
-      prompt: "Tôi nhận được hoa từ chị Sakura.",
-      answers: ["さくらさんに花をもらいます", "さくらさんに花をもらいます。", "さくらさんにはなをもらいます", "さくらさんにはなをもらいます。"],
-      grammar: "N1 は N2 に N3 を もらいます",
-      explanation: "もらいます là nhận. Người cho đứng trước に, vật nhận được đứng trước を."
-    },
-    {
-      id: "l7-e10",
-      prompt: "Tôi đã mượn đĩa CD từ Sakura.",
-      answers: ["さくらさんにCDを借りました", "さくらさんにCDを借りました。", "さくらさんにＣＤを借りました", "さくらさんにＣＤを借りました。"],
-      grammar: "Động từ かります",
-      explanation: "借りました là dạng quá khứ của 借ります (mượn). さくらさんに chỉ người cho mượn."
-    },
-    {
-      id: "l7-e11",
-      prompt: "Tôi học tiếng Nhật từ giáo viên.",
-      answers: ["先生に日本語を習います", "先生に日本語を習います。", "せんせいににほんごをならいます", "せんせいににほんごをならいます。"],
-      grammar: "Động từ ならいます",
-      explanation: "習います（ならいます）là học từ một người hướng dẫn. 先生に là người dạy."
-    },
-    {
-      id: "l7-e12",
-      prompt: "Bạn đã làm bài tập chưa?",
-      answers: ["もう宿題をしましたか", "もう宿題をしましたか。", "もうしゅくだいをしましたか", "もうしゅくだいをしましたか。"],
-      grammar: "もう + Động từ thể ました",
-      explanation: "もう宿題をしましたか hỏi người nghe đã làm bài tập hay chưa. しました là dạng quá khứ của します."
-    },
-    {
-      id: "l7-e13",
-      prompt: "Vâng, tôi làm rồi.",
-      answers: ["はい、もうしました", "はい、もうしました。", "はいもうしました", "はいもうしました。"],
-      grammar: "もう + Động từ thể ました",
-      explanation: "もうしました diễn tả hành động đã hoàn thành."
-    },
-    {
-      id: "l7-e14",
-      prompt: "Không, tôi vẫn chưa.",
-      answers: ["いいえ、まだです", "いいえ、まだです。", "いいえまだです", "いいえまだです。"],
-      grammar: "もう + Động từ thể ました",
-      explanation: "Khi chưa thực hiện hành động, câu trả lời tự nhiên là いいえ、まだです。"
-    },
-    {
-      id: "l7-e15",
-      prompt: "Tôi đã tặng quà cho mẹ.",
-      answers: ["母にプレゼントをあげました", "母にプレゼントをあげました。", "ははにプレゼントをあげました", "ははにプレゼントをあげました。"],
-      grammar: "N1 は N2 に N3 を あげます",
-      explanation: "母（はは）là mẹ mình. あげました là dạng quá khứ của あげます, diễn tả đã tặng."
-    }
-  ]
+
+exercises: [
+  {
+    id: "l7-e01",
+    prompt: "Tôi cắt giấy bằng kéo.",
+    answers: ["はさみで紙を切ります", "はさみで紙を切ります。"],
+    hiraganaAnswers: ["はさみでかみをきります", "はさみでかみをきります。"],
+    grammar: "Danh từ (công cụ) + で + Động từ",
+    explanation: "はさみ là cái kéo, 紙 là giấy, 切ります là cắt. Trợ từ で chỉ công cụ dùng để cắt."
+  },
+  {
+    id: "l7-e02",
+    prompt: "Tôi ăn cơm bằng đũa.",
+    answers: ["箸でごはんを食べます", "箸でごはんを食べます。", "はしでごはんを食べます", "はしでごはんを食べます。"],
+    hiraganaAnswers: ["はしでごはんをたべます", "はしでごはんをたべます。"],
+    grammar: "Danh từ (công cụ) + で + Động từ",
+    explanation: "箸（はし）là đũa. で đứng sau danh từ chỉ công cụ, còn を đánh dấu đối tượng của hành động ăn."
+  },
+  {
+    id: "l7-e03",
+    prompt: "Tôi viết báo cáo bằng máy tính.",
+    answers: ["パソコンでレポートを書きます", "パソコンでレポートを書きます。"],
+    hiraganaAnswers: ["ぱそこんでれぽーとをかきます", "ぱそこんでれぽーとをかきます。"],
+    grammar: "Danh từ (công cụ) + で + Động từ",
+    explanation: "パソコン là máy tính cá nhân, レポート là báo cáo, 書きます là viết."
+  },
+  {
+    id: "l7-e04",
+    prompt: "Từ 'Cảm ơn' trong tiếng Nhật là gì?",
+    answers: ["「ありがとう」は日本語で何ですか", "「ありがとう」は日本語で何ですか。", "ありがとうは日本語で何ですか", "ありがとうは日本語で何ですか。"],
+    hiraganaAnswers: ["「ありがとう」はにほんごでなんですか", "「ありがとう」はにほんごでなんですか。", "ありがとうはにほんごでなんですか", "ありがとうはにほんごでなんですか。"],
+    grammar: "「Từ / câu」+ は + ～語で + 何ですか",
+    explanation: "日本語 là tiếng Nhật. で chỉ ngôn ngữ dùng để diễn đạt từ hoặc câu được hỏi."
+  },
+  {
+    id: "l7-e05",
+    prompt: "Tôi tặng hoa cho bạn.",
+    answers: ["友達に花をあげます", "友達に花をあげます。", "ともだちにはなをあげます", "ともだちにはなをあげます。"],
+    hiraganaAnswers: ["ともだちにはなをあげます", "ともだちにはなをあげます。"],
+    grammar: "N1 は N2 に N3 を あげます",
+    explanation: "あげます là cho/tặng. 友達に chỉ người nhận, 花を là vật được tặng."
+  },
+  {
+    id: "l7-e06",
+    prompt: "Anh Yamada tặng hoa cho anh Santos.",
+    answers: ["山田さんはサントスさんに花をあげます", "山田さんはサントスさんに花をあげます。"],
+    hiraganaAnswers: ["やまださんはさんとすさんにはなをあげます", "やまださんはさんとすさんにはなをあげます。"],
+    grammar: "N1 は N2 に N3 を あげます",
+    explanation: "山田さん là người tặng, サントスさん là người nhận, 花 là vật được tặng."
+  },
+  {
+    id: "l7-e07",
+    prompt: "Tôi cho bạn mượn tiền.",
+    answers: ["友達にお金を貸します", "友達にお金を貸します。", "ともだちにおかねをかします", "ともだちにおかねをかします。"],
+    hiraganaAnswers: ["ともだちにおかねをかします", "ともだちにおかねをかします。"],
+    grammar: "Động từ かします",
+    explanation: "貸します（かします）là cho mượn. Người cho mượn đứng trước trợ từ に."
+  },
+  {
+    id: "l7-e08",
+    prompt: "Tôi dạy tiếng Nhật cho bạn.",
+    answers: ["友達に日本語を教えます", "友達に日本語を教えます。", "ともだちににほんごをおしえます", "ともだちににほんごをおしえます。"],
+    hiraganaAnswers: ["ともだちににほんごをおしえます", "ともだちににほんごをおしえます。"],
+    grammar: "Động từ おしえます",
+    explanation: "教えます（おしえます）là dạy hoặc chỉ cho. 友達に là người được dạy."
+  },
+  {
+    id: "l7-e09",
+    prompt: "Tôi nhận được hoa từ chị Sakura.",
+    answers: ["さくらさんに花をもらいます", "さくらさんに花をもらいます。", "さくらさんにはなをもらいます", "さくらさんにはなをもらいます。"],
+    hiraganaAnswers: ["さくらさんにはなをもらいます", "さくらさんにはなをもらいます。"],
+    grammar: "N1 は N2 に N3 を もらいます",
+    explanation: "もらいます là nhận. Người cho đứng trước に, vật nhận được đứng trước を."
+  },
+  {
+    id: "l7-e10",
+    prompt: "Tôi đã mượn đĩa CD từ Sakura.",
+    answers: ["さくらさんにCDを借りました", "さくらさんにCDを借りました。", "さくらさんにＣＤを借りました", "さくらさんにＣＤを借りました。"],
+    hiraganaAnswers: ["さくらさんにしーでぃーをかりました", "さくらさんにしーでぃーをかりました。"],
+    grammar: "Động từ かります",
+    explanation: "借りました là dạng quá khứ của 借ります (mượn). さくらさんに chỉ người cho mượn."
+  },
+  {
+    id: "l7-e11",
+    prompt: "Tôi học tiếng Nhật từ giáo viên.",
+    answers: ["先生に日本語を習います", "先生に日本語を習います。", "せんせいににほんごをならいます", "せんせいににほんごをならいます。"],
+    hiraganaAnswers: ["せんせいににほんごをならいます", "せんせいににほんごをならいます。"],
+    grammar: "Động từ ならいます",
+    explanation: "習います（ならいます）là học từ một người hướng dẫn. 先生に là người dạy."
+  },
+  {
+    id: "l7-e12",
+    prompt: "Bạn đã làm bài tập chưa?",
+    answers: ["もう宿題をしましたか", "もう宿題をしましたか。", "もうしゅくだいをしましたか", "もうしゅくだいをしましたか。"],
+    hiraganaAnswers: ["もうしゅくだいをしましたか", "もうしゅくだいをしましたか。"],
+    grammar: "もう + Động từ thể ました",
+    explanation: "もう宿題をしましたか hỏi người nghe đã làm bài tập hay chưa. しました là dạng quá khứ của します."
+  },
+  {
+    id: "l7-e13",
+    prompt: "Vâng, tôi làm rồi.",
+    answers: ["はい、もうしました", "はい、もうしました。", "はいもうしました", "はいもうしました。"],
+    hiraganaAnswers: ["はい、もうしました", "はい、もうしました。", "はいもうしました", "はいもうしました。"],
+    grammar: "もう + Động từ thể ました",
+    explanation: "もうしました diễn tả hành động đã hoàn thành."
+  },
+  {
+    id: "l7-e14",
+    prompt: "Không, tôi vẫn chưa.",
+    answers: ["いいえ、まだです", "いいえ、まだです。", "いいえまだです", "いいえまだです。"],
+    hiraganaAnswers: ["いいえ、まだです", "いいえ、まだです。", "いいえまだです", "いいえまだです。"],
+    grammar: "もう + Động từ thể ました",
+    explanation: "Khi chưa thực hiện hành động, câu trả lời tự nhiên là いいえ、まだです。"
+  },
+  {
+    id: "l7-e15",
+    prompt: "Tôi đã tặng quà cho mẹ.",
+    answers: ["母にプレゼントをあげました", "母にプレゼントをあげました。", "ははにプレゼントをあげました", "ははにプレゼントをあげました。"],
+    hiraganaAnswers: ["ははにぷれぜんとをあげました", "ははにぷれぜんとをあげました。"],
+    grammar: "N1 は N2 に N3 を あげます",
+    explanation: "母（はは）là mẹ mình. あげました là dạng quá khứ của あげます, diễn tả đã tặng."
+  }
+]
+
 };

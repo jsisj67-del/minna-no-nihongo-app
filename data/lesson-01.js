@@ -156,63 +156,119 @@ window.MinnaData.lesson01 = {
     { hiragana: "はたち", value: 20, meaning: "20 tuổi" }
   ],
 
-  exercises: [
-    {
-      id: 1,
-      prompt: "Tôi là Michael Miller.",
-      answers: ["わたしはマイク ミラーです。", "わたしはマイクミラーです。"],
-      grammar: "N1 は N2 です。",
-      explanation: "Dùng は để đánh dấu chủ đề và です để khẳng định."
-    },
-    {
-      id: 2,
-      prompt: "Anh Santos không phải là học sinh/sinh viên.",
-      answers: ["サントスさんはがくせいじゃありません。", "サントスさんは学生じゃありません。"],
-      grammar: "N1 は N2 じゃありません。",
-      explanation: "じゃありません là dạng phủ định của です."
-    },
-    {
-      id: 3,
-      prompt: "Anh Miller có phải là nhân viên công ty không?",
-      answers: ["ミラーさんはかいしゃいんですか。", "ミラーさんは会社員ですか。"],
-      grammar: "N1 は N2 ですか。",
-      explanation: "Đặt か ở cuối câu để tạo câu hỏi."
-    },
-    {
-      id: 4,
-      prompt: "Tôi là người Việt Nam. Bạn cũng là người Việt Nam phải không?",
-      answers: ["わたしはベトナムじんです。あなたもベトナムじんですか。"],
-      grammar: "N1 は N2 ですか。／N1 も N2 です。",
-      explanation: "も có nghĩa là cũng và thay thế は trong cách dùng này."
-    },
-    {
-      id: 5,
-      prompt: "Nhân viên của IMC.",
-      answers: ["IMCのしゃいん", "IMCの社員"],
-      grammar: "N1 の N2",
-      explanation: "の biểu thị quan hệ giữa hai danh từ."
-    },
-    {
-      id: 6,
-      prompt: "Taro bao nhiêu tuổi?",
-      answers: ["たろうくんはなんさいですか。", "たろうくんは何歳ですか。"],
-      grammar: "N は なんさいですか。",
-      explanation: "なんさい dùng để hỏi tuổi."
-    },
-    {
-      id: 7,
-      prompt: "Người kia là ai?",
-      answers: ["あのひとはだれですか。", "あの人はだれですか。", "あの人は誰ですか。"],
-      grammar: "N は だれですか。",
-      explanation: "だれ dùng để hỏi danh tính một người."
-    },
-    {
-      id: 8,
-      prompt: "Anh/chị A là người Việt Nam.",
-      answers: ["Aさんはベトナムじんです。", "Aさんはベトナム人です。"],
-      grammar: "A は ～じんです。",
-      explanation: "じん được đặt sau tên quốc gia để chỉ quốc tịch."
-    }
-  ]
+
+exercises: [
+  {
+    id: 1,
+    prompt: "Tôi là Michael Miller.",
+    answers: [
+      "わたしはマイク ミラーです。",
+      "わたしはマイクミラーです。",
+      "私はマイク・ミラーです。",
+      "私はマイクミラーです。"
+    ],
+    hiraganaAnswers: [
+      "わたしはまいくみらーです。"
+    ],
+    grammar: "N1 は N2 です。",
+    explanation: "Dùng は để đánh dấu chủ đề và です để khẳng định."
+  },
+  {
+    id: 2,
+    prompt: "Anh Santos không phải là học sinh/sinh viên.",
+    answers: [
+      "サントスさんはがくせいじゃありません。",
+      "サントスさんは学生じゃありません。",
+      "サントスさんは学生ではありません。"
+    ],
+    hiraganaAnswers: [
+      "さんとすさんはがくせいじゃありません。",
+      "さんとすさんはがくせいではありません。"
+    ],
+    grammar: "N1 は N2 じゃありません。",
+    explanation: "じゃありません là dạng phủ định của です."
+  },
+  {
+    id: 3,
+    prompt: "Anh Miller có phải là nhân viên công ty không?",
+    answers: [
+      "ミラーさんはかいしゃいんですか。",
+      "ミラーさんは会社員ですか。"
+    ],
+    hiraganaAnswers: [
+      "みらーさんはかいしゃいんですか。"
+    ],
+    grammar: "N1 は N2 ですか。",
+    explanation: "Đặt か ở cuối câu để tạo câu hỏi."
+  },
+  {
+    id: 4,
+    prompt: "Tôi là người Việt Nam. Bạn cũng là người Việt Nam phải không?",
+    answers: [
+      "わたしはベトナムじんです。あなたもベトナムじんですか。",
+      "私はベトナム人です。あなたもベトナム人ですか。"
+    ],
+    hiraganaAnswers: [
+      "わたしはべとなむじんです。あなたもべとなむじんですか。"
+    ],
+    grammar: "N1 は N2 ですか。／N1 も N2 です。",
+    explanation: "も có nghĩa là cũng và thay thế は trong cách dùng này."
+  },
+  {
+    id: 5,
+    prompt: "Nhân viên của IMC.",
+    answers: [
+      "IMCのしゃいん",
+      "IMCの社員"
+    ],
+    hiraganaAnswers: [
+      "あいえむしーのしゃいん"
+    ],
+    grammar: "N1 の N2",
+    explanation: "の biểu thị quan hệ giữa hai danh từ."
+  },
+  {
+    id: 6,
+    prompt: "Taro bao nhiêu tuổi?",
+    answers: [
+      "たろうくんはなんさいですか。",
+      "たろうくんは何歳ですか。",
+      "太郎くんは何歳ですか。"
+    ],
+    hiraganaAnswers: [
+      "たろうくんはなんさいですか。"
+    ],
+    grammar: "N は なんさいですか。",
+    explanation: "なんさい dùng để hỏi tuổi."
+  },
+  {
+    id: 7,
+    prompt: "Người kia là ai?",
+    answers: [
+      "あのひとはだれですか。",
+      "あの人はだれですか。",
+      "あの人は誰ですか。"
+    ],
+    hiraganaAnswers: [
+      "あのひとはだれですか。"
+    ],
+    grammar: "N は だれですか。",
+    explanation: "だれ dùng để hỏi danh tính một người."
+  },
+  {
+    id: 8,
+    prompt: "Anh/chị A là người Việt Nam.",
+    answers: [
+      "Aさんはベトナムじんです。",
+      "Aさんはベトナム人です。"
+    ],
+    hiraganaAnswers: [
+      "Aさんはべとなむじんです。"
+    ],
+    grammar: "A は ～じんです。",
+    explanation: "じん được đặt sau tên quốc gia để chỉ quốc tịch."
+  }
+]
+
 
 };

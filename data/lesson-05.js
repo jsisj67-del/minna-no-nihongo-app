@@ -118,114 +118,134 @@ window.MinnaData.lesson05 = {
     }
   ],
 
-  exercises: [
-    {
-      id: "l5-e01",
-      prompt: "Tôi đi đến trường.",
-      answers: ["学校へ行きます", "学校へ行きます。"],
-      grammar: "Địa điểm + へ + 行きます",
-      explanation: "Dùng へ sau địa điểm để biểu thị hướng di chuyển. 行きます có nghĩa là đi."
-    },
-    {
-      id: "l5-e02",
-      prompt: "Bạn A đến trường.",
-      answers: ["Aさんは学校へ来ます", "Aさんは学校へ来ます。"],
-      grammar: "Địa điểm + へ + 来ます",
-      explanation: "来ます có nghĩa là đến. へ đứng sau địa điểm mà người hoặc vật di chuyển tới."
-    },
-    {
-      id: "l5-e03",
-      prompt: "Tôi về nhà.",
-      answers: ["家へ帰ります", "家へ帰ります。"],
-      grammar: "Địa điểm + へ + 帰ります",
-      explanation: "帰ります có nghĩa là về. 家へ là về nhà."
-    },
-    {
-      id: "l5-e04",
-      prompt: "Tôi không đi đến trường.",
-      answers: ["学校へ行きません", "学校へ行きません。"],
-      grammar: "Động từ thể ます → ません",
-      explanation: "行きません là dạng phủ định của 行きます, có nghĩa là không đi."
-    },
-    {
-      id: "l5-e05",
-      prompt: "Tôi đã không đi đến trường.",
-      answers: ["学校へ行きませんでした", "学校へ行きませんでした。"],
-      grammar: "Động từ thể ます → ませんでした",
-      explanation: "行きませんでした là dạng quá khứ phủ định, có nghĩa là đã không đi."
-    },
-    {
-      id: "l5-e06",
-      prompt: "Bạn có đi đến trường không?",
-      answers: ["学校へ行きますか", "学校へ行きますか。"],
-      grammar: "Câu hỏi với か",
-      explanation: "Thêm か ở cuối câu để tạo câu hỏi. Mẫu câu vẫn giữ trợ từ へ sau địa điểm."
-    },
-    {
-      id: "l5-e07",
-      prompt: "Bạn đã đi đâu?",
-      answers: ["どこへ行きましたか", "どこへ行きましたか。"],
-      grammar: "どこ + へ + động từ",
-      explanation: "どこ có nghĩa là ở đâu hoặc đâu. 行きました là dạng quá khứ của 行きます."
-    },
-    {
-      id: "l5-e08",
-      prompt: "Tôi đi xe đạp đến trường.",
-      answers: ["自転車で学校へ行きます", "自転車で学校へ行きます。"],
-      grammar: "Phương tiện + で + địa điểm + へ",
-      explanation: "で đứng sau phương tiện giao thông để chỉ phương tiện được sử dụng. へ chỉ hướng đến."
-    },
-    {
-      id: "l5-e09",
-      prompt: "Tôi không đi xe buýt đến bệnh viện.",
-      answers: ["バスで病院へ行きません", "バスで病院へ行きません。"],
-      grammar: "Phương tiện + で + 行きません",
-      explanation: "バスで nghĩa là bằng xe buýt. 行きません biểu thị hành động không đi."
-    },
-    {
-      id: "l5-e10",
-      prompt: "Bạn đã đi đến công viên bằng phương tiện gì?",
-      answers: ["なんで公園へ行きましたか", "なんで公園へ行きましたか。"],
-      grammar: "なんで + phương tiện/cách thức",
-      explanation: "なんで được dùng để hỏi phương tiện trong mẫu câu của bài. 公園へ chỉ hướng đến công viên."
-    },
-    {
-      id: "l5-e11",
-      prompt: "Bạn về Việt Nam bằng phương tiện gì?",
-      answers: ["なんでベトナムへ帰りますか", "なんでベトナムへ帰りますか。"],
-      grammar: "なんで + địa điểm + へ + động từ",
-      explanation: "なんで hỏi phương tiện di chuyển; 帰ります có nghĩa là về."
-    },
-    {
-      id: "l5-e12",
-      prompt: "Tôi đã đến Nhật Bản cùng bạn.",
-      answers: ["友達と日本へ来ました", "友達と日本へ来ました。"],
-      grammar: "Người đi cùng + と + động từ",
-      explanation: "友達と có nghĩa là cùng với bạn. 来ました là dạng quá khứ của 来ます."
-    },
-    {
-      id: "l5-e13",
-      prompt: "Bạn đã đến Nhật Bản khi nào?",
-      answers: ["いつ日本へ来ましたか", "いつ日本へ来ましたか。"],
-      grammar: "いつ + thời điểm cần hỏi",
-      explanation: "いつ dùng để hỏi thời điểm. 来ました là dạng quá khứ của 来ます."
-    },
-    {
-      id: "l5-e14",
-      prompt: "Ngày mai bạn có đi đến trường không?",
-      answers: ["あした学校へ行きますか", "あした学校へ行きますか。"],
-      grammar: "Thời gian + địa điểm + へ + động từ + か",
-      explanation: "あした có nghĩa là ngày mai. か ở cuối câu tạo câu hỏi."
-    },
-    {
-      id: "l5-e15",
-      prompt: "Không, ngày mai tôi không đi. Tôi nghỉ đấy.",
-      answers: [
-        "いいえ、あした行きません。休みますよ",
-        "いいえ、あした行きません。休みますよ。"
-      ],
-      grammar: "Phủ định + よ",
-      explanation: "行きません biểu thị không đi. よ ở cuối câu 休みますよ dùng để nhấn mạnh thông tin người nói muốn thông báo."
-    }
-  ]
+
+exercises: [
+  {
+    id: "l5-e01",
+    prompt: "Tôi đi đến trường.",
+    answers: ["学校へ行きます", "学校へ行きます。"],
+    hiraganaAnswers: ["がっこうへいきます", "がっこうへいきます。"],
+    grammar: "Địa điểm + へ + 行きます",
+    explanation: "Dùng へ sau địa điểm để biểu thị hướng di chuyển. 行きます có nghĩa là đi."
+  },
+  {
+    id: "l5-e02",
+    prompt: "Bạn A đến trường.",
+    answers: ["Aさんは学校へ来ます", "Aさんは学校へ来ます。"],
+    hiraganaAnswers: ["Aさんはがっこうへきます", "Aさんはがっこうへきます。"],
+    grammar: "Địa điểm + へ + 来ます",
+    explanation: "来ます có nghĩa là đến. へ đứng sau địa điểm mà người hoặc vật di chuyển tới."
+  },
+  {
+    id: "l5-e03",
+    prompt: "Tôi về nhà.",
+    answers: ["家へ帰ります", "家へ帰ります。"],
+    hiraganaAnswers: ["いえへかえります", "いえへかえります。"],
+    grammar: "Địa điểm + へ + 帰ります",
+    explanation: "帰ります có nghĩa là về. 家へ là về nhà."
+  },
+  {
+    id: "l5-e04",
+    prompt: "Tôi không đi đến trường.",
+    answers: ["学校へ行きません", "学校へ行きません。"],
+    hiraganaAnswers: ["がっこうへいきません", "がっこうへいきません。"],
+    grammar: "Động từ thể ます → ません",
+    explanation: "行きません là dạng phủ định của 行きます, có nghĩa là không đi."
+  },
+  {
+    id: "l5-e05",
+    prompt: "Tôi đã không đi đến trường.",
+    answers: ["学校へ行きませんでした", "学校へ行きませんでした。"],
+    hiraganaAnswers: ["がっこうへいきませんでした", "がっこうへいきませんでした。"],
+    grammar: "Động từ thể ます → ませんでした",
+    explanation: "行きませんでした là dạng quá khứ phủ định, có nghĩa là đã không đi."
+  },
+  {
+    id: "l5-e06",
+    prompt: "Bạn có đi đến trường không?",
+    answers: ["学校へ行きますか", "学校へ行きますか。"],
+    hiraganaAnswers: ["がっこうへいきますか", "がっこうへいきますか。"],
+    grammar: "Câu hỏi với か",
+    explanation: "Thêm か ở cuối câu để tạo câu hỏi. Mẫu câu vẫn giữ trợ từ へ sau địa điểm."
+  },
+  {
+    id: "l5-e07",
+    prompt: "Bạn đã đi đâu?",
+    answers: ["どこへ行きましたか", "どこへ行きましたか。"],
+    hiraganaAnswers: ["どこへいきましたか", "どこへいきましたか。"],
+    grammar: "どこ + へ + động từ",
+    explanation: "どこ có nghĩa là ở đâu hoặc đâu. 行きました là dạng quá khứ của 行きます."
+  },
+  {
+    id: "l5-e08",
+    prompt: "Tôi đi xe đạp đến trường.",
+    answers: ["自転車で学校へ行きます", "自転車で学校へ行きます。"],
+    hiraganaAnswers: ["じてんしゃでがっこうへいきます", "じてんしゃでがっこうへいきます。"],
+    grammar: "Phương tiện + で + địa điểm + へ",
+    explanation: "で đứng sau phương tiện giao thông để chỉ phương tiện được sử dụng. へ chỉ hướng đến."
+  },
+  {
+    id: "l5-e09",
+    prompt: "Tôi không đi xe buýt đến bệnh viện.",
+    answers: ["バスで病院へ行きません", "バスで病院へ行きません。"],
+    hiraganaAnswers: ["ばすでびょういんへいきません", "ばすでびょういんへいきません。"],
+    grammar: "Phương tiện + で + 行きません",
+    explanation: "バスで nghĩa là bằng xe buýt. 行きません biểu thị hành động không đi."
+  },
+  {
+    id: "l5-e10",
+    prompt: "Bạn đã đi đến công viên bằng phương tiện gì?",
+    answers: ["なんで公園へ行きましたか", "なんで公園へ行きましたか。"],
+    hiraganaAnswers: ["なんでこうえんへいきましたか", "なんでこうえんへいきましたか。"],
+    grammar: "なんで + phương tiện/cách thức",
+    explanation: "なんで được dùng để hỏi phương tiện trong mẫu câu của bài. 公園へ chỉ hướng đến công viên."
+  },
+  {
+    id: "l5-e11",
+    prompt: "Bạn về Việt Nam bằng phương tiện gì?",
+    answers: ["なんでベトナムへ帰りますか", "なんでベトナムへ帰りますか。"],
+    hiraganaAnswers: ["なんでべとなむへかえりますか", "なんでべとなむへかえりますか。"],
+    grammar: "なんで + địa điểm + へ + động từ",
+    explanation: "なんで hỏi phương tiện di chuyển; 帰ります có nghĩa là về."
+  },
+  {
+    id: "l5-e12",
+    prompt: "Tôi đã đến Nhật Bản cùng bạn.",
+    answers: ["友達と日本へ来ました", "友達と日本へ来ました。"],
+    hiraganaAnswers: ["ともだちとにほんへきました", "ともだちとにほんへきました。"],
+    grammar: "Người đi cùng + と + động từ",
+    explanation: "友達と có nghĩa là cùng với bạn. 来ました là dạng quá khứ của 来ます."
+  },
+  {
+    id: "l5-e13",
+    prompt: "Bạn đã đến Nhật Bản khi nào?",
+    answers: ["いつ日本へ来ましたか", "いつ日本へ来ましたか。"],
+    hiraganaAnswers: ["いつにほんへきましたか", "いつにほんへきましたか。"],
+    grammar: "いつ + thời điểm cần hỏi",
+    explanation: "いつ dùng để hỏi thời điểm. 来ました là dạng quá khứ của 来ます."
+  },
+  {
+    id: "l5-e14",
+    prompt: "Ngày mai bạn có đi đến trường không?",
+    answers: ["あした学校へ行きますか", "あした学校へ行きますか。"],
+    hiraganaAnswers: ["あしたがっこうへいきますか", "あしたがっこうへいきますか。"],
+    grammar: "Thời gian + địa điểm + へ + động từ + か",
+    explanation: "あした có nghĩa là ngày mai. か ở cuối câu tạo câu hỏi."
+  },
+  {
+    id: "l5-e15",
+    prompt: "Không, ngày mai tôi không đi. Tôi nghỉ đấy.",
+    answers: [
+      "いいえ、あした行きません。休みますよ",
+      "いいえ、あした行きません。休みますよ。"
+    ],
+    hiraganaAnswers: [
+      "いいえ、あしたいきません。やすみますよ",
+      "いいえ、あしたいきません。やすみますよ。"
+    ],
+    grammar: "Phủ định + よ",
+    explanation: "行きません biểu thị không đi. よ ở cuối câu 休みますよ dùng để nhấn mạnh thông tin người nói muốn thông báo."
+  }
+]
+
 };

@@ -138,115 +138,216 @@ window.MinnaData.lesson04 = {
     }
   ],
 
-  exercises: [
-    {
-      id: 1,
-      prompt: "Bây giờ là mấy giờ?",
-      answers: ["今、何時ですか。", "今何時ですか。", "いま、なんじですか。", "いまなんじですか。"],
-      grammar: "今 ～時 ～分です",
-      explanation: "Dùng 今（いま）何時（なんじ）ですか để hỏi giờ hiện tại."
-    },
-    {
-      id: 2,
-      prompt: "Bây giờ là 7 giờ 15 phút.",
-      answers: ["７時１５分です。", "7時15分です。", "しちじじゅうごふんです。"],
-      grammar: "～時 ～分",
-      explanation: "７時 đọc là しちじ; １５分 đọc là じゅうごふん."
-    },
-    {
-      id: 3,
-      prompt: "Bây giờ là 8 giờ tối.",
-      answers: ["午後８時です。", "午後8時です。", "ごごはちじです。"],
-      grammar: "午前・午後",
-      explanation: "午後（ごご） biểu thị thời gian sau 12 giờ trưa."
-    },
-    {
-      id: 4,
-      prompt: "Ngày nào tôi cũng học.",
-      answers: ["私は毎日勉強します。", "毎日勉強します。", "わたしはまいにちべんきょうします。"],
-      grammar: "Vます",
-      explanation: "勉強します là thể lịch sự khẳng định; 毎日（まいにち） nghĩa là mỗi ngày."
-    },
-    {
-      id: 5,
-      prompt: "Ngày nào tôi cũng không học.",
-      answers: ["私は毎日勉強しません。", "毎日勉強しません。", "わたしはまいにちべんきょうしません。"],
-      grammar: "Vません",
-      explanation: "Vません là dạng phủ định lịch sự của Vます."
-    },
-    {
-      id: 6,
-      prompt: "Hôm qua tôi đã học.",
-      answers: ["昨日勉強しました。", "きのうべんきょうしました。"],
-      grammar: "Vました",
-      explanation: "昨日（きのう） nghĩa là hôm qua; 勉強しました là quá khứ khẳng định."
-    },
-    {
-      id: 7,
-      prompt: "Hôm qua tôi đã không học.",
-      answers: ["昨日勉強しませんでした。", "きのうべんきょうしませんでした。"],
-      grammar: "Vませんでした",
-      explanation: "Vませんでした là dạng phủ định lịch sự trong quá khứ."
-    },
-    {
-      id: 8,
-      prompt: "Tôi thức dậy lúc 6 giờ.",
-      answers: ["６時に起きます。", "6時に起きます。", "ろくじにおきます。"],
-      grammar: "Thời gian に + Động từ",
-      explanation: "に đứng sau mốc thời gian cụ thể để chỉ thời điểm hành động."
-    },
-    {
-      id: 9,
-      prompt: "Tôi đi ngủ lúc 22 giờ.",
-      answers: ["２２時に寝ます。", "22時に寝ます。", "にじゅうにじにねます。"],
-      grammar: "Thời gian に + Động từ",
-      explanation: "寝ます（ねます） nghĩa là ngủ; に đánh dấu thời điểm đi ngủ."
-    },
-    {
-      id: 10,
-      prompt: "Tôi làm việc từ 9 giờ đến 17 giờ 30 mỗi ngày.",
-      answers: [
-        "毎日９時から１７時３０分まで働きます。",
-        "毎日9時から17時30分まで働きます。",
-        "まいにちくじからじゅうしちじさんじゅっぷんまではたらきます。"
-      ],
-      grammar: "から・まで",
-      explanation: "から chỉ thời điểm bắt đầu; まで chỉ thời điểm kết thúc."
-    },
-    {
-      id: 11,
-      prompt: "Hôm nay bạn học từ mấy giờ đến mấy giờ?",
-      answers: ["今日は何時から何時まで勉強しますか。", "今日何時から何時まで勉強しますか。"],
-      grammar: "何時から何時まで",
-      explanation: "何時から hỏi thời điểm bắt đầu; 何時まで hỏi thời điểm kết thúc."
-    },
-    {
-      id: 12,
-      prompt: "Thứ Bảy và Chủ nhật tôi nghỉ.",
-      answers: ["土曜日と日曜日は休みます。", "どようびとにちようびはやすみます。"],
-      grammar: "Danh từ 1 と Danh từ 2",
-      explanation: "と nối hai danh từ, có nghĩa là 'và'."
-    },
-    {
-      id: 13,
-      prompt: "Vất vả nhỉ.",
-      answers: ["大変ですね。", "たいへんですね。"],
-      grammar: "Câu + ね",
-      explanation: "ね ở cuối câu thể hiện sự đồng tình hoặc cảm thông."
-    },
-    {
-      id: 14,
-      prompt: "Ngày nào tôi cũng làm việc.",
-      answers: ["毎日働きます。", "毎日働きます。", "まいにちはたらきます。"],
-      grammar: "Vます",
-      explanation: "働きます（はたらきます） nghĩa là làm việc; 毎日 là mỗi ngày."
-    },
-    {
-      id: 15,
-      prompt: "Tối qua tôi đã ngủ.",
-      answers: ["ゆうべ寝ました。", "ゆうべねました。"],
-      grammar: "Vました",
-      explanation: "ゆうべ nghĩa là tối hôm qua; 寝ました là dạng quá khứ của 寝ます."
-    }
-  ]
+
+exercises: [
+  {
+    id: 1,
+    prompt: "Bây giờ là mấy giờ?",
+    answers: [
+      "今、何時ですか。",
+      "今何時ですか。",
+      "いま、なんじですか。",
+      "いまなんじですか。"
+    ],
+    hiraganaAnswers: [
+      "いま、なんじですか。",
+      "いまなんじですか。"
+    ],
+    grammar: "今 ～時 ～分です",
+    explanation: "Dùng 今（いま）何時（なんじ）ですか để hỏi giờ hiện tại."
+  },
+  {
+    id: 2,
+    prompt: "Bây giờ là 7 giờ 15 phút.",
+    answers: [
+      "７時１５分です。",
+      "7時15分です。",
+      "しちじじゅうごふんです。"
+    ],
+    hiraganaAnswers: [
+      "しちじじゅうごふんです。"
+    ],
+    grammar: "～時 ～分",
+    explanation: "７時 đọc là しちじ; １５分 đọc là じゅうごふん."
+  },
+  {
+    id: 3,
+    prompt: "Bây giờ là 8 giờ tối.",
+    answers: [
+      "午後８時です。",
+      "午後8時です。",
+      "ごごはちじです。"
+    ],
+    hiraganaAnswers: [
+      "ごごはちじです。"
+    ],
+    grammar: "午前・午後",
+    explanation: "午後（ごご） biểu thị thời gian sau 12 giờ trưa."
+  },
+  {
+    id: 4,
+    prompt: "Ngày nào tôi cũng học.",
+    answers: [
+      "私は毎日勉強します。",
+      "毎日勉強します。",
+      "わたしはまいにちべんきょうします。"
+    ],
+    hiraganaAnswers: [
+      "わたしはまいにちべんきょうします。",
+      "まいにちべんきょうします。"
+    ],
+    grammar: "Vます",
+    explanation: "勉強します là thể lịch sự khẳng định; 毎日（まいにち） nghĩa là mỗi ngày."
+  },
+  {
+    id: 5,
+    prompt: "Ngày nào tôi cũng không học.",
+    answers: [
+      "私は毎日勉強しません。",
+      "毎日勉強しません。",
+      "わたしはまいにちべんきょうしません。"
+    ],
+    hiraganaAnswers: [
+      "わたしはまいにちべんきょうしません。",
+      "まいにちべんきょうしません。"
+    ],
+    grammar: "Vません",
+    explanation: "Vません là dạng phủ định lịch sự của Vます."
+  },
+  {
+    id: 6,
+    prompt: "Hôm qua tôi đã học.",
+    answers: [
+      "昨日勉強しました。",
+      "きのうべんきょうしました。"
+    ],
+    hiraganaAnswers: [
+      "きのうべんきょうしました。"
+    ],
+    grammar: "Vました",
+    explanation: "昨日（きのう） nghĩa là hôm qua; 勉強しました là quá khứ khẳng định."
+  },
+  {
+    id: 7,
+    prompt: "Hôm qua tôi đã không học.",
+    answers: [
+      "昨日勉強しませんでした。",
+      "きのうべんきょうしませんでした。"
+    ],
+    hiraganaAnswers: [
+      "きのうべんきょうしませんでした。"
+    ],
+    grammar: "Vませんでした",
+    explanation: "Vませんでした là dạng phủ định lịch sự trong quá khứ."
+  },
+  {
+    id: 8,
+    prompt: "Tôi thức dậy lúc 6 giờ.",
+    answers: [
+      "６時に起きます。",
+      "6時に起きます。",
+      "ろくじにおきます。"
+    ],
+    hiraganaAnswers: [
+      "ろくじにおきます。"
+    ],
+    grammar: "Thời gian に + Động từ",
+    explanation: "に đứng sau mốc thời gian cụ thể để chỉ thời điểm hành động."
+  },
+  {
+    id: 9,
+    prompt: "Tôi đi ngủ lúc 22 giờ.",
+    answers: [
+      "２２時に寝ます。",
+      "22時に寝ます。",
+      "にじゅうにじにねます。"
+    ],
+    hiraganaAnswers: [
+      "にじゅうにじにねます。"
+    ],
+    grammar: "Thời gian に + Động từ",
+    explanation: "寝ます（ねます） nghĩa là ngủ; に đánh dấu thời điểm đi ngủ."
+  },
+  {
+    id: 10,
+    prompt: "Tôi làm việc từ 9 giờ đến 17 giờ 30 mỗi ngày.",
+    answers: [
+      "毎日９時から１７時３０分まで働きます。",
+      "毎日9時から17時30分まで働きます。",
+      "まいにちくじからじゅうしちじさんじゅっぷんまではたらきます。"
+    ],
+    hiraganaAnswers: [
+      "まいにちくじからじゅうしちじさんじゅっぷんまではたらきます。"
+    ],
+    grammar: "から・まで",
+    explanation: "から chỉ thời điểm bắt đầu; まで chỉ thời điểm kết thúc."
+  },
+  {
+    id: 11,
+    prompt: "Hôm nay bạn học từ mấy giờ đến mấy giờ?",
+    answers: [
+      "今日は何時から何時まで勉強しますか。",
+      "今日何時から何時まで勉強しますか。"
+    ],
+    hiraganaAnswers: [
+      "きょうはなんじからなんじまでべんきょうしますか。",
+      "きょうなんじからなんじまでべんきょうしますか。"
+    ],
+    grammar: "何時から何時まで",
+    explanation: "何時から hỏi thời điểm bắt đầu; 何時まで hỏi thời điểm kết thúc."
+  },
+  {
+    id: 12,
+    prompt: "Thứ Bảy và Chủ nhật tôi nghỉ.",
+    answers: [
+      "土曜日と日曜日は休みます。",
+      "どようびとにちようびはやすみます。"
+    ],
+    hiraganaAnswers: [
+      "どようびとにちようびはやすみます。"
+    ],
+    grammar: "Danh từ 1 と Danh từ 2",
+    explanation: "と nối hai danh từ, có nghĩa là 'và'."
+  },
+  {
+    id: 13,
+    prompt: "Vất vả nhỉ.",
+    answers: [
+      "大変ですね。",
+      "たいへんですね。"
+    ],
+    hiraganaAnswers: [
+      "たいへんですね。"
+    ],
+    grammar: "Câu + ね",
+    explanation: "ね ở cuối câu thể hiện sự đồng tình hoặc cảm thông."
+  },
+  {
+    id: 14,
+    prompt: "Ngày nào tôi cũng làm việc.",
+    answers: [
+      "毎日働きます。",
+      "まいにちはたらきます。"
+    ],
+    hiraganaAnswers: [
+      "まいにちはたらきます。"
+    ],
+    grammar: "Vます",
+    explanation: "働きます（はたらきます） nghĩa là làm việc; 毎日 là mỗi ngày."
+  },
+  {
+    id: 15,
+    prompt: "Tối qua tôi đã ngủ.",
+    answers: [
+      "ゆうべ寝ました。",
+      "ゆうべねました。"
+    ],
+    hiraganaAnswers: [
+      "ゆうべねました。"
+    ],
+    grammar: "Vました",
+    explanation: "ゆうべ nghĩa là tối hôm qua; 寝ました là dạng quá khứ của 寝ます."
+  }
+]
+
 };
