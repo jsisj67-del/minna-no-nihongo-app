@@ -105,90 +105,104 @@ window.MinnaData.lesson03 = {
     }
   ],
 
-  exercises: [
-    {
-      id: 1,
-      prompt: "Đây là phòng học.",
-      answers: ["ここは教室です。", "ここはきょうしつです。"],
-      grammar: "ここ",
-      explanation: "ここ chỉ địa điểm gần người nói; 教室（きょうしつ） là phòng học."
-    },
-    {
-      id: 2,
-      prompt: "Nhà ăn ở chỗ đó.",
-      answers: ["食堂はそこです。", "しょくどうはそこです。"],
-      grammar: "そこ・N は địa điểm です",
-      explanation: "そこ chỉ địa điểm gần người nghe."
-    },
-    {
-      id: 3,
-      prompt: "Nhà vệ sinh ở đằng kia.",
-      answers: ["トイレはあそこです。"],
-      grammar: "あそこ",
-      explanation: "あそこ chỉ địa điểm xa cả người nói và người nghe."
-    },
-    {
-      id: 4,
-      prompt: "Quầy lễ tân ở đâu?",
-      answers: ["受付はどこですか。", "うけつけはどこですか。"],
-      grammar: "どこ",
-      explanation: "どこ là từ nghi vấn dùng để hỏi địa điểm."
-    },
-    {
-      id: 5,
-      prompt: "Ngân hàng ở đâu ạ?",
-      answers: ["銀行はどちらですか。", "ぎんこうはどちらですか。"],
-      grammar: "どちら",
-      explanation: "どちら là cách hỏi địa điểm lịch sự hơn どこ."
-    },
-    {
-      id: 6,
-      prompt: "Trường học ở đằng kia.",
-      answers: ["学校はあそこです。", "がっこうはあそこです。"],
-      grammar: "N は địa điểm です",
-      explanation: "Mẫu N1 は N2 です dùng để xác định vị trí của người hoặc vật."
-    },
-    {
-      id: 7,
-      prompt: "Rượu vang của Pháp.",
-      answers: ["フランスのワイン"],
-      grammar: "N1 の N2",
-      explanation: "の nối hai danh từ, biểu thị nguồn gốc hoặc xuất xứ."
-    },
-    {
-      id: 8,
-      prompt: "Cà phê của Brazil.",
-      answers: ["ブラジルのコーヒー"],
-      grammar: "N1 の N2",
-      explanation: "ブラジル là Brazil; の biểu thị nguồn gốc của cà phê."
-    },
-    {
-      id: 9,
-      prompt: "Chai rượu vang này bao nhiêu tiền?",
-      answers: ["このワインはいくらですか。"],
-      grammar: "いくらですか",
-      explanation: "いくらですか dùng để hỏi giá tiền."
-    },
-    {
-      id: 10,
-      prompt: "Giá là 2.300 yên.",
-      answers: ["２３００円です。", "2300円です。", "二千三百円です。"],
-      grammar: "～円",
-      explanation: "円（えん） là đơn vị tiền Nhật; ２３００円 là 2.300 yên."
-    },
-    {
-      id: 11,
-      prompt: "Vậy thì, cho tôi xem đôi giày này.",
-      answers: ["じゃ、このくつを見せてください。", "じゃ、この靴を見せてください。"],
-      grammar: "じゃ・～を見せてください",
-      explanation: "じゃ có nghĩa là vậy thì; ～を見せてください dùng để yêu cầu cho xem một món đồ."
-    },
-    {
-      id: 12,
-      prompt: "Cho tôi rượu vang.",
-      answers: ["ワインをください。"],
-      grammar: "～をください",
-      explanation: "～をください dùng để yêu cầu hoặc gọi món đồ muốn nhận."
-    }
-  ]
+
+exercises: [
+  {
+    id: 1,
+    prompt: "Đây là phòng học.",
+    answers: ["ここは教室です。", "ここはきょうしつです。"],
+    hiraganaAnswers: ["ここはきょうしつです。"],
+    grammar: "ここ",
+    explanation: "ここ chỉ địa điểm gần người nói; 教室（きょうしつ） là phòng học."
+  },
+  {
+    id: 2,
+    prompt: "Nhà ăn ở chỗ đó.",
+    answers: ["食堂はそこです。", "しょくどうはそこです。"],
+    hiraganaAnswers: ["しょくどうはそこです。"],
+    grammar: "そこ・N は địa điểm です",
+    explanation: "そこ chỉ địa điểm gần người nghe."
+  },
+  {
+    id: 3,
+    prompt: "Nhà vệ sinh ở đằng kia.",
+    answers: ["トイレはあそこです。"],
+    hiraganaAnswers: ["といれはあそこです。"],
+    grammar: "あそこ",
+    explanation: "あそこ chỉ địa điểm xa cả người nói và người nghe."
+  },
+  {
+    id: 4,
+    prompt: "Quầy lễ tân ở đâu?",
+    answers: ["受付はどこですか。", "うけつけはどこですか。"],
+    hiraganaAnswers: ["うけつけはどこですか。"],
+    grammar: "どこ",
+    explanation: "どこ là từ nghi vấn dùng để hỏi địa điểm."
+  },
+  {
+    id: 5,
+    prompt: "Ngân hàng ở đâu ạ?",
+    answers: ["銀行はどちらですか。", "ぎんこうはどちらですか。"],
+    hiraganaAnswers: ["ぎんこうはどちらですか。"],
+    grammar: "どちら",
+    explanation: "どちら là cách hỏi địa điểm lịch sự hơn どこ."
+  },
+  {
+    id: 6,
+    prompt: "Trường học ở đằng kia.",
+    answers: ["学校はあそこです。", "がっこうはあそこです。"],
+    hiraganaAnswers: ["がっこうはあそこです。"],
+    grammar: "N は địa điểm です",
+    explanation: "Mẫu N1 は N2 です dùng để xác định vị trí của người hoặc vật."
+  },
+  {
+    id: 7,
+    prompt: "Rượu vang của Pháp.",
+    answers: ["フランスのワイン"],
+    hiraganaAnswers: ["ふらんすのわいん"],
+    grammar: "N1 の N2",
+    explanation: "の nối hai danh từ, biểu thị nguồn gốc hoặc xuất xứ."
+  },
+  {
+    id: 8,
+    prompt: "Cà phê của Brazil.",
+    answers: ["ブラジルのコーヒー"],
+    hiraganaAnswers: ["ぶらじるのこーひー"],
+    grammar: "N1 の N2",
+    explanation: "ブラジル là Brazil; の biểu thị nguồn gốc của cà phê."
+  },
+  {
+    id: 9,
+    prompt: "Chai rượu vang này bao nhiêu tiền?",
+    answers: ["このワインはいくらですか。"],
+    hiraganaAnswers: ["このわいんはいくらですか。"],
+    grammar: "いくらですか",
+    explanation: "いくらですか dùng để hỏi giá tiền."
+  },
+  {
+    id: 10,
+    prompt: "Giá là 2.300 yên.",
+    answers: ["２３００円です。", "2300円です。", "二千三百円です。"],
+    hiraganaAnswers: ["にせんさんびゃくえんです。"],
+    grammar: "～円",
+    explanation: "円（えん） là đơn vị tiền Nhật; ２３００円 là 2.300 yên."
+  },
+  {
+    id: 11,
+    prompt: "Vậy thì, cho tôi xem đôi giày này.",
+    answers: ["じゃ、このくつを見せてください。", "じゃ、この靴を見せてください。"],
+    hiraganaAnswers: ["じゃ、このくつをみせてください。"],
+    grammar: "じゃ・～を見せてください",
+    explanation: "じゃ có nghĩa là vậy thì; ～を見せてください dùng để yêu cầu cho xem một món đồ."
+  },
+  {
+    id: 12,
+    prompt: "Cho tôi rượu vang.",
+    answers: ["ワインをください。"],
+    hiraganaAnswers: ["わいんをください。"],
+    grammar: "～をください",
+    explanation: "～をください dùng để yêu cầu hoặc gọi món đồ muốn nhận."
+  }
+]
+
 };

@@ -127,62 +127,110 @@ window.MinnaData.lesson02 = {
     }
   ],
 
-  exercises: [
-    {
-      id: 1,
-      prompt: "Cái này là máy tính.",
-      answers: ["これはパソコンです。"],
-      grammar: "これ",
-      explanation: "これ chỉ đồ vật ở gần người nói."
-    },
-    {
-      id: 2,
-      prompt: "Cái đó là quyển sách.",
-      answers: ["それは本です。", "それはほんです。"],
-      grammar: "それ",
-      explanation: "それ chỉ đồ vật ở gần người nghe."
-    },
-    {
-      id: 3,
-      prompt: "Cái kia là từ điển.",
-      answers: ["あれは辞書です。", "あれはじしょです。"],
-      grammar: "あれ",
-      explanation: "あれ chỉ đồ vật ở xa cả người nói và người nghe."
-    },
-    {
-      id: 4,
-      prompt: "Cuốn sách này là sách của tôi.",
-      answers: ["この本は私のほんです。", "この本は私の本です。"],
-      grammar: "この～・N1 の N2",
-      explanation: "この đứng trước danh từ; の biểu thị quan hệ sở hữu."
-    },
-    {
-      id: 5,
-      prompt: "Đây là cái gì?",
-      answers: ["これはなんですか。", "これは何ですか。"],
-      grammar: "なんですか",
-      explanation: "なんですか dùng để hỏi tên hoặc loại đồ vật."
-    },
-    {
-      id: 6,
-      prompt: "Vâng, đúng vậy.",
-      answers: ["はい、そうです。"],
-      grammar: "そうです",
-      explanation: "はい、そうです dùng để xác nhận điều vừa được hỏi."
-    },
-    {
-      id: 7,
-      prompt: "Đây là sách hay vở?",
-      answers: ["これは本ですか、ノートですか。", "これはほんですか、ノートですか。"],
-      grammar: "Câu 1 か、Câu 2 か",
-      explanation: "Câu hỏi lựa chọn nối hai phương án bằng か."
-    },
-    {
-      id: 8,
-      prompt: "Ô của tôi.",
-      answers: ["私のかさ", "私の傘"],
-      grammar: "N1 の N2",
-      explanation: "の biểu thị quan hệ sở hữu giữa hai danh từ."
-    }
-  ]
+
+exercises: [
+  {
+    id: 1,
+    prompt: "Cái này là máy tính.",
+    answers: [
+      "これはパソコンです。"
+    ],
+    hiraganaAnswers: [
+      "これはぱそこんです。"
+    ],
+    grammar: "これ",
+    explanation: "これ chỉ đồ vật ở gần người nói."
+  },
+  {
+    id: 2,
+    prompt: "Cái đó là quyển sách.",
+    answers: [
+      "それは本です。",
+      "それはほんです。"
+    ],
+    hiraganaAnswers: [
+      "それはほんです。"
+    ],
+    grammar: "それ",
+    explanation: "それ chỉ đồ vật ở gần người nghe."
+  },
+  {
+    id: 3,
+    prompt: "Cái kia là từ điển.",
+    answers: [
+      "あれは辞書です。",
+      "あれはじしょです。"
+    ],
+    hiraganaAnswers: [
+      "あれはじしょです。"
+    ],
+    grammar: "あれ",
+    explanation: "あれ chỉ đồ vật ở xa cả người nói và người nghe."
+  },
+  {
+    id: 4,
+    prompt: "Cuốn sách này là sách của tôi.",
+    answers: [
+      "この本は私のほんです。",
+      "この本は私の本です。"
+    ],
+    hiraganaAnswers: [
+      "このほんはわたしのほんです。"
+    ],
+    grammar: "この～・N1 の N2",
+    explanation: "この đứng trước danh từ; の biểu thị quan hệ sở hữu."
+  },
+  {
+    id: 5,
+    prompt: "Đây là cái gì?",
+    answers: [
+      "これはなんですか。",
+      "これは何ですか。"
+    ],
+    hiraganaAnswers: [
+      "これはなんですか。"
+    ],
+    grammar: "なんですか",
+    explanation: "なんですか dùng để hỏi tên hoặc loại đồ vật."
+  },
+  {
+    id: 6,
+    prompt: "Vâng, đúng vậy.",
+    answers: [
+      "はい、そうです。"
+    ],
+    hiraganaAnswers: [
+      "はい、そうです。"
+    ],
+    grammar: "そうです",
+    explanation: "はい、そうです dùng để xác nhận điều vừa được hỏi."
+  },
+  {
+    id: 7,
+    prompt: "Đây là sách hay vở?",
+    answers: [
+      "これは本ですか、ノートですか。",
+      "これはほんですか、ノートですか。"
+    ],
+    hiraganaAnswers: [
+      "これはほんですか、のーとですか。"
+    ],
+    grammar: "Câu 1 か、Câu 2 か",
+    explanation: "Câu hỏi lựa chọn nối hai phương án bằng か."
+  },
+  {
+    id: 8,
+    prompt: "Ô của tôi.",
+    answers: [
+      "私のかさ",
+      "私の傘"
+    ],
+    hiraganaAnswers: [
+      "わたしのかさ"
+    ],
+    grammar: "N1 の N2",
+    explanation: "の biểu thị quan hệ sở hữu giữa hai danh từ."
+  }
+]
+
 };
